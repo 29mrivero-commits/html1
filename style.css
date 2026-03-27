@@ -1,0 +1,16 @@
+:root {
+  --primary-black: #1a1a1a;
+  --burnished-gold: #c5a059;
+  --accent-terracotta: #b35a38;
+  --bg-cream: #fdfaf5;
+}
+
+body { margin: 0; font-family: 'Inter', sans-serif; background-color: var(--bg-cream); color: #2d2d2d; }
+h1, h2, h3 { font-family: 'Cinzel', serif; color: var(--primary-black); text-transform: uppercase; }
+nav { background: var(--primary-black); padding: 1.5rem; display: flex; justify-content: center; gap: 30px; }
+nav a { color: var(--burnished-gold); text-decoration: none; font-weight: bold; }
+.hero { height: 70vh; background-size: cover; background-position: center; display: flex; flex-direction: column; align-items: center; justify-content: center; color: white; text-align: center; }
+.cta-button { background-color: var(--burnished-gold); color: var(--primary-black); padding: 15px 40px; border: none; font-weight: bold; cursor: pointer; }
+.mosaic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; padding: 40px; }
+.mosaic-grid img { width: 100%; height: 300px; object-fit: cover; border-bottom: 4px solid var(--burnished-gold); }
+footer { background: var(--primary-black); color: var(--bg-cream); text-align: center; padding: 1rem; }
